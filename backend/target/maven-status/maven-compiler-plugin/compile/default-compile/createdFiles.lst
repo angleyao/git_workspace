@@ -1,0 +1,15 @@
+com\example\resourcemanagement\config\WebConfig.class
+com\example\resourcemanagement\model\Resource.class
+com\example\resourcemanagement\config\DataInitializer.class
+com\example\resourcemanagement\controller\ResourceController.class
+com\example\resourcemanagement\model\ResourceStatus.class
+com\example\resourcemanagement\repository\ResourceRepository.class
+com\example\resourcemanagement\dto\ResourceRequest.class
+com\example\resourcemanagement\dto\CategoryStatistic.class
+com\example\resourcemanagement\exception\GlobalExceptionHandler.class
+com\example\resourcemanagement\dto\ResourceStatistics.class
+com\example\resourcemanagement\ResourceManagementApplication.class
+com\example\resourcemanagement\dto\ApiError.class
+com\example\resourcemanagement\exception\ResourceNotFoundException.class
+com\example\resourcemanagement\exception\DuplicateResourceCodeException.class
+com\example\resourcemanagement\service\ResourceService.class
